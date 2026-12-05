@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-05",
-  "fetchedAt": "2026-12-05T11:27+09:00",
+  "fetchedAt": "2026-12-05T22:22+09:00",
   "season": "2026-2027",
   "source": "https://www.okfinancialsports.com/volleyball/game/team_ranking.asp",
   "teams": [
@@ -30,15 +30,15 @@
     },
     {
       "rank": 4,
-      "team": "대한항공",
-      "played": 8,
-      "win": 4,
+      "team": "우리카드",
+      "played": 9,
+      "win": 5,
       "loss": 4,
-      "points": 12
+      "points": 14
     },
     {
       "rank": 5,
-      "team": "우리카드",
+      "team": "대한항공",
       "played": 8,
       "win": 4,
       "loss": 4,
@@ -47,10 +47,10 @@
     {
       "rank": 6,
       "team": "OK저축은행",
-      "played": 8,
+      "played": 9,
       "win": 2,
-      "loss": 6,
-      "points": 9
+      "loss": 7,
+      "points": 10
     },
     {
       "rank": 7,
