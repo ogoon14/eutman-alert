@@ -1,11 +1,19 @@
 {
-  "asOf": "2026-12-25",
-  "fetchedAt": "2026-12-25T22:51+09:00",
+  "asOf": "2026-12-26",
+  "fetchedAt": "2026-12-26T22:07+09:00",
   "season": "2026-2027",
   "source": "https://www.okfinancialsports.com/volleyball/game/team_ranking.asp",
   "teams": [
     {
       "rank": 1,
+      "team": "한국전력",
+      "played": 14,
+      "win": 10,
+      "loss": 4,
+      "points": 29
+    },
+    {
+      "rank": 2,
       "team": "대한항공",
       "played": 14,
       "win": 9,
@@ -13,19 +21,11 @@
       "points": 27
     },
     {
-      "rank": 2,
-      "team": "한국전력",
-      "played": 13,
-      "win": 9,
-      "loss": 4,
-      "points": 26
-    },
-    {
       "rank": 3,
       "team": "현대캐피탈",
-      "played": 14,
+      "played": 15,
       "win": 9,
-      "loss": 5,
+      "loss": 6,
       "points": 26
     },
     {
