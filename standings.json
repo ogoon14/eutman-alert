@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-26",
-  "fetchedAt": "2026-12-26T22:07+09:00",
+  "asOf": "2026-12-27",
+  "fetchedAt": "2026-12-27T22:21+09:00",
   "season": "2026-2027",
   "source": "https://www.okfinancialsports.com/volleyball/game/team_ranking.asp",
   "teams": [
@@ -22,7 +22,7 @@
     },
     {
       "rank": 3,
-      "team": "현대캐피탈",
+      "team": "삼성화재",
       "played": 15,
       "win": 9,
       "loss": 6,
@@ -30,18 +30,18 @@
     },
     {
       "rank": 4,
-      "team": "삼성화재",
-      "played": 14,
-      "win": 8,
+      "team": "현대캐피탈",
+      "played": 15,
+      "win": 9,
       "loss": 6,
-      "points": 23
+      "points": 26
     },
     {
       "rank": 5,
       "team": "우리카드",
-      "played": 13,
+      "played": 14,
       "win": 6,
-      "loss": 7,
+      "loss": 8,
       "points": 18
     },
     {
