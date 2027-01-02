@@ -1,16 +1,16 @@
 {
-  "asOf": "2027-01-02",
-  "fetchedAt": "2027-01-02T01:43+09:00",
+  "asOf": "2027-01-03",
+  "fetchedAt": "2027-01-03T00:21+09:00",
   "season": "2026-2027",
   "source": "https://www.okfinancialsports.com/volleyball/game/team_ranking.asp",
   "teams": [
     {
       "rank": 1,
       "team": "한국전력",
-      "played": 15,
-      "win": 11,
+      "played": 16,
+      "win": 12,
       "loss": 4,
-      "points": 32
+      "points": 35
     },
     {
       "rank": 2,
@@ -55,9 +55,9 @@
     {
       "rank": 7,
       "team": "KB손해보험",
-      "played": 15,
+      "played": 16,
       "win": 4,
-      "loss": 11,
+      "loss": 12,
       "points": 12
     }
   ]
